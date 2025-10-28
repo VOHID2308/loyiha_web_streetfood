@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biz haqimizda | Usto bobo fast food cafe</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: '#E63946',
+              secondary: '#F1FAEE',
+              accent: '#A8DADC',
+              dark: '#1D3557',
+            }
+          }
+        }
+      }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Oswald:wght@700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-secondary font-sans">
+    <custom-navbar></custom-navbar>
+    
+    <main>
+      <!-- About Header -->
+      <section class="relative py-32 overflow-hidden bg-dark text-white">
+        <div class="absolute inset-0 bg-black opacity-40"></div>
+        <div class="bg-[url('http://static.photos/food/1200x630/23')] bg-cover bg-center h-full w-full"></div>
+        <div class="absolute inset-0 flex items-center justify-center text-center px-4">
+          <div class="max-w-4xl mx-auto z-10">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 font-heading">Bizning tarix</h1>
+            <p class="text-xl md:text-2xl mb-8">Bizdan qaynoq qalblarga</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Our Story -->
+      <section class="py-20 px-4 bg-white">
+        <div class="max-w-6xl mx-auto">
+          <div class="grid md:grid-cols-2 gap-12 items-center mb-20">
+            <div>
+              <h2 class="text-4xl font-bold mb-6 text-dark font-heading">How It Began</h2>
+              <p class="text-lg mb-6 text-gray-700">Spicy Bites Street Eats was founded in 2015 by Chef Nong, who grew up helping her grandmother run a street food stall in Bangkok. After moving to the US, she missed the vibrant flavors of authentic Thai street food and decided to bring those memories to life.</p>
+              <p class="text-lg text-gray-700">What started as a small food truck quickly grew into a beloved local eatery, known for its bold flavors and welcoming atmosphere.</p>
+            </div>
+            <div class="rounded-lg overflow-hidden shadow-xl">
+              <img src="http://static.photos/people/640x360/1" alt="Chef Nong" class="w-full h-96 object-cover">
+            </div>
+          </div>
+
+          <!-- Our Philosophy -->
+          <div class="grid md:grid-cols-2 gap-12 items-center mb-20">
+            <div class="order-1 md:order-2">
+              <h2 class="text-4xl font-bold mb-6 text-dark font-heading">Our Philosophy</h2>
+              <p class="text-lg mb-6 text-gray-700">At Spicy Bites, we believe street food is more than just quick meals - it's a cultural experience. Each dish tells a story of tradition, family, and community.</p>
+              <p class="text-lg mb-6 text-gray-700">We source fresh, high-quality ingredients and prepare everything in-house using traditional techniques. Our spice blends and sauces are made from scratch daily.</p>
+              <div class="bg-accent p-6 rounded-lg">
+                <p class="text-lg font-semibold text-dark">"Good food should make you feel something - whether it's nostalgia, excitement, or that perfect level of spice that makes you reach for another bite."</p>
+                <p class="mt-4 font-medium">- Chef Nong</p>
+              </div>
+            </div>
+            <div class="order-2 md:order-1 rounded-lg overflow-hidden shadow-xl">
+              <img src="http://static.photos/food/640x360/24" alt="Our kitchen" class="w-full h-96 object-cover">
+            </div>
+          </div>
+
+          <!-- Our Team -->
+          <div class="text-center mb-20">
+            <h2 class="text-4xl font-bold mb-16 text-dark font-heading">Jamoa bilan uchrashuv</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+              <!-- Team Member 1 -->
+              <div class="bg-secondary rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition duration-300">
+                <img src="http://static.photos/people/640x360/2" alt="Chef Nong" class="w-full h-64 object-cover">
+                <div class="p-6">
+                  <h3 class="text-2xl font-bold mb-1 text-dark">Mamarajab</h3>
+                  <p class="text-primary font-semibold mb-4">Bosh oshpaz / Ega</p>
+                  <p class="text-gray-700">20+ years of experience cooking authentic Thai street food.</p>
+                </div>
+              </div>
+              
+              <!-- Team Member 2 -->
+              <div class="bg-secondary rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition duration-300">
+                <img src="http://static.photos/people/640x360/3" alt="Manager" class="w-full h-64 object-cover">
+                <div class="p-6">
+                  <h3 class="text-2xl font-bold mb-1 text-dark">Abduvohid</h3>
+                  <p class="text-primary font-semibold mb-4">ish boshqaruvchi</p>
+                  <p class="text-gray-700"> sure every guest feels welcome and leaves satisfied.</p>
+                </div>
+              </div>
+              
+              <!-- Team Member 3 -->
+              <div class="bg-secondary rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition duration-300">
+                <img src="http://static.photos/people/640x360/4" alt="Sous Chef" class="w-full h-64 object-cover">
+                <div class="p-6">
+                  <h3 class="text-2xl font-bold mb-1 text-dark">keldibek</h3>
+                  <p class="text-primary font-semibold mb-4">Chef</p>
+                  <p class="text-gray-700">Specializes in recreating classic street food with a modern twist.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Gallery -->
+          <div class="text-center">
+            <h2 class="text-4xl font-bold mb-16 text-dark font-heading">Behind The Scenes</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+              <img src="https://i.guim.co.uk/img/media/ba57c7fdb0672625da780d8093f1ae1804fb9d0d/0_75_6464_3879/master/6464.jpg?width=1200&height=900&quality=85&auto=format&fit=crop&s=88fd0fc4d66ef470df5d7040f014292a" alt="Kitchen" class="rounded-lg shadow-md h-48 w-full object-cover">
+              <img src="http://static.photos/food/320x240/26" alt="Ingredients" class="rounded-lg shadow-md h-48 w-full object-cover">
+              <img src="http://static.photos/food/320x240/27" alt="Cooking" class="rounded-lg shadow-md h-48 w-full object-cover">
+              <img src="http://static.photos/food/320x240/28" alt="Dishes" class="rounded-lg shadow-md h-48 w-full object-cover">
+              <img src="http://static.photos/food/320x240/29" alt="Team" class="rounded-lg shadow-md h-48 w-full object-cover">
+              <img src="http://static.photos/food/320x240/30" alt="Customers" class="rounded-lg shadow-md h-48 w-full object-cover">
+              <img src="http://static.photos/food/320x240/31" alt="Food" class="rounded-lg shadow-md h-48 w-full object-cover">
+              <img src="http://static.photos/food/320x240/32" alt="Food" class="rounded-lg shadow-md h-48 w-full object-cover">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Call to Action -->
+      <section class="py-16 px-4 bg-primary text-white text-center">
+        <div class="max-w-4xl mx-auto">
+          <h2 class="text-3xl font-bold mb-6 font-heading">Keling tamlar jamlanmasinni tatib koring</h2>
+          <p class="text-xl mb-8">Experience authentic street food flavors made with passion and tradition</p>
+          <a href="/menu.html" class="bg-white hover:bg-gray-100 text-primary font-bold py-3 px-8 rounded-full text-lg transition duration-300 inline-block">View Menu</a>
+        </div>
+      </section>
+    </main>
+
+    <custom-footer></custom-footer>
+
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>
+      feather.replace();
+    </script>
+</body>
+</html>

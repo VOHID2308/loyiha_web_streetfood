@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spicy Bites Street Eats | Authentic Street Food</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: '#E63946',
+              secondary: '#F1FAEE',
+              accent: '#A8DADC',
+              dark: '#1D3557',
+            }
+          }
+        }
+      }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Oswald:wght@700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-secondary font-sans">
+    <custom-navbar></custom-navbar>
+    
+    <main>
+      <!-- Hero Section -->
+      <section class="relative h-screen overflow-hidden">
+        <div class="absolute inset-0 bg-black opacity-40"></div>
+        <div class="bg-[url('http://static.photos/food/1200x630/5')] bg-cover bg-center h-full w-full"></div>
+        <div class="absolute inset-0 flex items-center justify-center text-center px-4">
+          <div class="max-w-4xl mx-auto text-white z-10">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 font-heading">USTO BOBO fast food cafe</h1>
+            <p class="text-xl md:text-2xl mb-8">Xoxlagan menudagi taomni buyurtma qiling </p>
+            <a href="#menu" class="bg-primary hover:bg-red-700 text-white font-bold py-3 px-8 rounded-full text-lg transition duration-300 inline-block">Explore Menu</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section class="py-20 px-4 bg-white">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+          <div>
+            <h2 class="text-4xl font-bold mb-6 text-dark font-heading">Bizning tarix</h2>
+            <p class="text-lg mb-6 text-gray-700">Urgutning gavjum ko'chalarida tug'ilgan Usto bobo sizning mahallangizga haqiqiy ko'cha taomlari lazzatlarini olib keladi. Bizning retseptlarimiz avloddan-avlodga o'tib, siz xohlagan portlovchi ta'mni ta'minlash uchun mukammallashtirilgan.</p>
+            <p class="text-lg mb-8 text-gray-700">Har bir taom mahalliy manbalardan olingan ingredientlar va ko'cha taomlari madaniyatini hurmat qiladigan an'anaviy pishirish usullaridan foydalangan holda buyurtma berish uchun yangi tayyorlanadi.</p>
+            <a href="/about.html" class="bg-dark hover:bg-blue-900 text-white font-bold py-3 px-8 rounded-full text-lg transition duration-300 inline-block">Learn More</a>
+          </div>
+          <div class="grid grid-cols-2 gap-4">
+            <img src="http://static.photos/food/640x360/1" alt="Street food 1" class="rounded-lg shadow-lg h-64 w-full object-cover">
+            <img src="http://static.photos/food/640x360/2" alt="Street food 2" class="rounded-lg shadow-lg h-64 w-full object-cover">
+            <img src="http://static.photos/food/640x360/3" alt="Street food 3" class="rounded-lg shadow-lg h-64 w-full object-cover">
+            <img src="http://static.photos/food/640x360/4" alt="Street food 4" class="rounded-lg shadow-lg h-64 w-full object-cover">
+          </div>
+        </div>
+      </section>
+
+      <!-- Menu Preview -->
+      <section id="menu" class="py-20 px-4 bg-accent">
+        <div class="max-w-6xl mx-auto">
+          <h2 class="text-4xl font-bold mb-16 text-center text-dark font-heading">Mashxur yeguliklar</h2>
+          <div class="grid md:grid-cols-3 gap-8">
+            <!-- Item 1 -->
+            <div class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition duration-300">
+              <img src="https://mikebakesnyc.com/wp-content/uploads/2022/08/Photo-Aug-15-1-42-41-PM-360x225.jpg" alt="Pad Thai" class="w-full h-48 object-cover">
+              <div class="p-6">
+                <h3 class="text-2xl font-bold mb-2 text-dark">Pizza mangal </h3>
+                <p class="text-gray-700 mb-4">Mangalda pishirilgan mol go'shti bilan qoplangan ajoyib pitsa</p>
+                <div class="flex justify-between items-center">
+                  <span class="text-xl font-bold text-primary">$ 90 ming </span>
+                  <button class="bg-primary hover:bg-red-700 text-white font-bold py-2 px-4 rounded-full transition duration-300"> hozir buyurtma</button>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Item 2 -->
+            <div class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition duration-300">
+              <img src="http://static.photos/food/640x360/7" alt="Satay" class="w-full h-48 object-cover">
+              <div class="p-6">
+                <h3 class="text-2xl font-bold mb-2 text-dark">Chikken</h3>
+                <p class="text-gray-700 mb-4">Qovurilgan kfc chikken qarsildoq va achchiq tamli .</p>
+                <div class="flex justify-between items-center">
+                  <span class="text-xl font-bold text-primary">$ 90 ming kgsi </span>
+                  <button class="bg-primary hover:bg-red-700 text-white font-bold py-2 px-4 rounded-full transition duration-300"> hozir Buyutma</button>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Item 3 -->
+            <div class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition duration-300">
+              <img src="http://static.photos/food/640x360/8" alt="Som Tam" class="w-full h-48 object-cover">
+              <div class="p-6">
+                <h3 class="text-2xl font-bold mb-2 text-dark">Xot dog</h3>
+                <p class="text-gray-700 mb-4"> Tabga qarab tayyorlanadigan xot dog standart Canadskiy 2 ta .</p>
+                <div class="flex justify-between items-center">
+                  <span class="text-xl font-bold text-primary">$ 18 ming </span>
+                  <button class="bg-primary hover:bg-red-700 text-white font-bold py-2 px-4 rounded-full transition duration-300">Hozir buyurtma</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="text-center mt-12">
+            <a href="/menu.html" class="bg-dark hover:bg-blue-900 text-white font-bold py-3 px-8 rounded-full text-lg transition duration-300 inline-block">Full Menu</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section class="py-20 px-4 bg-white">
+        <div class="max-w-6xl mx-auto">
+          <h2 class="text-4xl font-bold mb-16 text-center text-dark font-heading">Ta'om sevuvchilar</h2>
+          <div class="grid md:grid-cols-3 gap-8">
+            <!-- Testimonial 1 -->
+            <div class="bg-secondary p-8 rounded-lg shadow-md">
+              <div class="flex items-center mb-4">
+                <div class="bg-primary text-white rounded-full w-12 h-12 flex items-center justify-center font-bold text-xl">JD</div>
+                <div class="ml-4">
+                  <h4 class="font-bold text-lg">Jamie D.</h4>
+                  <div class="flex text-yellow-400">
+                    <i data-feather="star"></i>
+                    <i data-feather="star"></i>
+                    <i data-feather="star"></i>
+                    <i data-feather="star"></i>
+                    <i data-feather="star"></i>
+                  </div>
+                </div>
+              </div>
+              <p class="text-gray-700">"Doimiy mijozlarimiz xar doim bizdan minnatdor va buni bilishni istasangiz cafega tashrif buyuring !"</p>
+            </div>
+            
+            <!-- Testimonial 2 -->
+            <div class="bg-secondary p-8 rounded-lg shadow-md">
+              <div class="flex items-center mb-4">
+                <div class="bg-primary text-white rounded-full w-12 h-12 flex items-center justify-center font-bold text-xl">MS</div>
+                <div class="ml-4">
+                  <h4 class="font-bold text-lg">Maria S.</h4>
+                  <div class="flex text-yellow-400">
+                    <i data-feather="star"></i>
+                    <i data-feather="star"></i>
+                    <i data-feather="star"></i>
+                    <i data-feather="star"></i>
+                    <i data-feather="star"></i>
+                  </div>
+                </div>
+              </div>
+              <p class="text-gray-700">"Bizning hamma fast food ovqatlarimiz mashxur va bu xar qanday muhitda Urgut vibeni bera oladi !"</p>
+            </div>
+            
+            <!-- Testimonial 3 -->
+            <div class="bg-secondary p-8 rounded-lg shadow-md">
+              <div class="flex items-center mb-4">
+                <div class="bg-primary text-white rounded-full w-12 h-12 flex items-center justify-center font-bold text-xl">TP</div>
+                <div class="ml-4">
+                  <h4 class="font-bold text-lg">Tom P.</h4>
+                  <div class="flex text-yellow-400">
+                    <i data-feather="star"></i>
+                    <i data-feather="star"></i>
+                    <i data-feather="star"></i>
+                    <i data-feather="star"></i>
+                    <i data-feather="star"></i>
+                  </div>
+                </div>
+              </div>
+              <p class="text-gray-700">"Men ziravorlar darajasiga shubha bilan qaradim, lekin xodimlar mening bag'rikengligim uchun mukammal narsani tanlashga yordam berishdi. Albatta qaytib keladi!"</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Location -->
+      <section class="py-20 px-4 bg-dark text-white">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+          <div>
+            <h2 class="text-4xl font-bold mb-6 font-heading">Tashrif</h2>
+            <div class="mb-6">
+              <h3 class="text-xl font-bold mb-2">Address</h3>
+              <p>Go's shaxarchasi<br>Koktepa kochasi<br>ochiq kunlar 24/7</p>
+            </div>
+            <div class="mb-6">
+              <h3 class="text-xl font-bold mb-2">Contact</h3>
+              <p>Telefon: (97) 611-7767<br>Email: Usto@bobocafe.com</p>
+            </div>
+            <div>
+              <h3 class="text-xl font-bold mb-2">Bizga qoshiling</h3>
+              <div class="flex gap-4">
+                <a href="#" class="text-white hover:text-accent transition duration-300"><i data-feather="instagram"></i></a>
+                <a href="#" class="text-white hover:text-accent transition duration-300"><i data-feather="facebook"></i></a>
+                <a href="#" class="text-white hover:text-accent transition duration-300"><i data-feather="twitter"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="h-96 bg-gray-300 rounded-lg overflow-hidden">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.215209179828!2d-73.98784492433412!3d40.74844097138982!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1712241081555!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <custom-footer></custom-footer>
+
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>
+      feather.replace();
+    </script>
+</body>
+</html>

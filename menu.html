@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Spicy Bites Street Eats</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: '#E63946',
+              secondary: '#F1FAEE',
+              accent: '#A8DADC',
+              dark: '#1D3557',
+            }
+          }
+        }
+      }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Oswald:wght@700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-secondary font-sans">
+    <custom-navbar></custom-navbar>
+    
+    <main>
+      <!-- Menu Header -->
+      <section class="relative py-32 overflow-hidden bg-dark text-white">
+        <div class="absolute inset-0 bg-black opacity-40"></div>
+        <div class="bg-[url('http://static.photos/food/1200x630/10')] bg-cover bg-center h-full w-full"></div>
+        <div class="absolute inset-0 flex items-center justify-center text-center px-4">
+          <div class="max-w-4xl mx-auto z-10">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 font-heading">Bizning Menu</h1>
+            <p class="text-xl md:text-2xl mb-8">Bizning cafeda ta'mlar mujassam</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Menu Sections -->
+      <section class="py-20 px-4 bg-white">
+        <div class="max-w-6xl mx-auto">
+          <!-- Appetizers -->
+          <div class="mb-20">
+            <h2 class="text-4xl font-bold mb-12 text-center text-dark font-heading">Tatib koring</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+              <!-- Item 1 -->
+              <div class="bg-secondary rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition duration-300">
+                <img src="data:image/jpeg;base64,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" alt="Spring Rolls" class="w-full h-48 object-cover">
+                <div class="p-6">
+                  <div class="flex justify-between items-start mb-2">
+                    <h3 class="text-2xl font-bold text-dark">Qovurilgan tuxum</h3>
+                    <span class="text-xl font-bold text-primary">2 ming</span>
+                  </div>
+                  <p class="text-gray-700 mb-4">Oddiy qovurilgan tuxumni sa'nat darajasida pishirilganiga guvoh boling</p>
+                  <div class="flex justify-between items-center">
+                    <span class="text-sm font-semibold text-primary">Oddiy</span>
+                    <button class="bg-primary hover:bg-red-700 text-white font-bold py-2 px-4 rounded-full transition duration-300">Buyurtmaga</button>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Item 2 -->
+              <div class="bg-secondary rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition duration-300">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4pCG4nj4AgCcq2xZ9EBiN5S9gpQD2_Klhwg&s" alt="Fish Cakes" class="w-full h-48 object-cover">
+                <div class="p-6">
+                  <div class="flex justify-between items-start mb-2">
+                    <h3 class="text-2xl font-bold text-dark">Set qovurma </h3>
+                    <span class="text-xl font-bold text-primary">$ 15 ming</span>
+                  </div>
+                  <p class="text-gray-700 mb-4">Ajoyib ketchup va turli ta'mlar bilan boyitilgan oliy nav sosiskalar va kartoshka free </p>
+                  <div class="flex justify-between items-center">
+                    <span class="text-sm font-semibold text-primary">Canadskiy va free</span>
+                    <button class="bg-primary hover:bg-red-700 text-white font-bold py-2 px-4 rounded-full transition duration-300">Buyurtmaga</button>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Item 3 -->
+              <div class="bg-secondary rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition duration-300">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDoJyO5UOEgIa_ST-OBKYSkilsSpcCjXMd7Q&s" alt="Corn Fritters" class="w-full h-48 object-cover">
+                <div class="p-6">
+                  <div class="flex justify-between items-start mb-2">
+                    <h3 class="text-2xl font-bold text-dark">cofee</h3>
+                    <span class="text-xl font-bold text-primary">$ 5 ming</span>
+                  </div>
+                  <p class="text-gray-700 mb-4">Shirin chinakkam kofeni tamini his qiling </p>
+                  <div class="flex justify-between items-center">
+                    <span class="text-sm font-semibold text-primary">Capuchino</span>
+                    <button class="bg-primary hover:bg-red-700 text-white font-bold py-2 px-4 rounded-full transition duration-300">Buyurtmaga</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mains -->
+          <div class="mb-20">
+            <h2 class="text-4xl font-bold mb-12 text-center text-dark font-heading">ASOSIY TA'OMLAR</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+              <!-- Item 1 -->
+              <div class="bg-secondary rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition duration-300">
+                <img src="https://www.lafourneedoree.fr/ca/wp-content/uploads/sites/2/2022/05/classic-burger.png" alt="Pad Thai" class="w-full h-48 object-cover">
+                <div class="p-6">
+                  <div class="flex justify-between items-start mb-2">
+                    <h3 class="text-2xl font-bold text-dark">Burger</h3>
+                    <span class="text-xl font-bold text-primary">$ 40 ming </span>
+                  </div>
+                  <p class="text-gray-700 mb-4">Classic burger sevuvchilar uchun maxsus tayyorlanadi .</p>
+                  <div class="flex justify-between items-center">
+                    <span class="text-sm font-semibold text-primary">Classic</span>
+                    <button class="bg-primary hover:bg-red-700 text-white font-bold py-2 px-4 rounded-full transition duration-300">Buyurtmaga</button>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Item 2 -->
+              <div class="bg-secondary rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition duration-300">
+                <img src="https://www.sargento.com/assets/Uploads/Recipe/Image/GreatAmericanBurger__FocusFillWyIwLjAwIiwiMC4wMCIsODAwLDQ3OF0_CompressedW10.jpg
+                " alt="Green Curry" class="w-full h-48 object-cover">
+                <div class="p-6">
+                  <div class="flex justify-between items-start mb-2">
+                    <h3 class="text-2xl font-bold text-dark">Dabl burger </h3>
+                    <span class="text-xl font-bold text-primary">$ 50 ming </span>
+                  </div>
+                  <p class="text-gray-700 mb-4"> 2 ta katletli dabl burger to'yimli .</p>
+                  <div class="flex justify-between items-center">
+                    <span class="text-sm font-semibold text-primary">dabl</span>
+                    <button class="bg-primary hover:bg-red-700 text-white font-bold py-2 px-4 rounded-full transition duration-300">Buyurtmaga</button>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Item 3 -->
+              <div class="bg-secondary rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition duration-300">
+                <img src="https://imageproxy.wolt.com/menu/menu-images/64fb03e8266572789d9bed9b/11d2ead4-7ff1-11ee-a9f5-ae1f41023bc3_______________.jpg" alt="Basil Fried Rice" class="w-full h-48 object-cover">
+                <div class="p-6">
+                  <div class="flex justify-between items-start mb-2">
+                    <h3 class="text-2xl font-bold text-dark">Lavash mini</h3>
+                    <span class="text-xl font-bold text-primary">$ 35 ming </span>
+                  </div>
+                  <p class="text-gray-700 mb-4"> Go'shtli Lavash mini baralla ayta olamiz bunday Urgut lavashni hali yeb kormagansiz  </p>
+                  <div class="flex justify-between items-center">
+                    <span class="text-sm font-semibold text-primary">Mini</span>
+                    <button class="bg-primary hover:bg-red-700 text-white font-bold py-2 px-4 rounded-full transition duration-300">Buyurtmaga</button>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Item 4 -->
+              <div class="bg-secondary rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition duration-300">
+                <img src="https://imageproxy.wolt.com/menu/menu-images/64fb03e8266572789d9bed9b/11d2ead4-7ff1-11ee-a9f5-ae1f41023bc3_______________.jpg" alt="Pad See Ew" class="w-full h-48 object-cover">
+                <div class="p-6">
+                  <div class="flex justify-between items-start mb-2">
+                    <h3 class="text-2xl font-bold text-dark">Lavash standart</h3>
+                    <span class="text-xl font-bold text-primary">$ 45 ming </span>
+                  </div>
+                  <p class="text-gray-700 mb-4">Go'shtli Lavash standart baralla ayta olamiz bunday Urgut lavashni hali yeb kormagansiz</p>
+                  <div class="flex justify-between items-center">
+                    <span class="text-sm font-semibold text-primary">standart</span>
+                    <button class="bg-primary hover:bg-red-700 text-white font-bold py-2 px-4 rounded-full transition duration-300">Buyurtmaga</button>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Item 5 -->
+              <div class="bg-secondary rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition duration-300">
+                <img src="https://imageproxy.wolt.com/menu/menu-images/64fb03e8266572789d9bed9b/11d2ead4-7ff1-11ee-a9f5-ae1f41023bc3_______________.jpg" alt="Massaman Curry" class="w-full h-48 object-cover">
+                <div class="p-6">
+                  <div class="flex justify-between items-start mb-2">
+                    <h3 class="text-2xl font-bold text-dark">Lavash katta</h3>
+                    <span class="text-xl font-bold text-primary">$ 55 ming </span>
+                  </div>
+                  <p class="text-gray-700 mb-4">Go'shtli katta Lavash baralla ayta olamiz bunday Urgut lavashni hali yeb kormagansiz</p>
+                  <div class="flex justify-between items-center">
+                    <span class="text-sm font-semibold text-primary">Katta</span>
+                    <button class="bg-primary hover:bg-red-700 text-white font-bold py-2 px-4 rounded-full transition duration-300">Buyurtmaga</button>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Item 6 -->
+              <div class="bg-secondary rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition duration-300">
+                <img src="https://ik.imagekit.io/smithfield/armour/4353bced-f940-00d0-8c6e-13a0a4a7f5c2/2ac60829-5178-4a6e-80cf-6ca43d862cee/Quick-and-Easy-Pepperoni-Pizza-700x700.jpeg?tr=w-1160,c-at_max,f-auto" alt="Tom Yum Soup" class="w-full h-48 object-cover">
+                <div class="p-6">
+                  <div class="flex justify-between items-start mb-2">
+                    <h3 class="text-2xl font-bold text-dark">Pitsa peperoni</h3>
+                    <span class="text-xl font-bold text-primary">$ 70 ming </span>
+                  </div>
+                  <p class="text-gray-700 mb-4">Classic pitsa peperoni sizni lazzatingiz uchun </p>
+                  <div class="flex justify-between items-center">
+                    <span class="text-sm font-semibold text-primary">kolbasali</span>
+                    <button class="bg-primary hover:bg-red-700 text-white font-bold py-2 px-4 rounded-full transition duration-300">Buyurtmaga</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Desserts -->
+          <div>
+            <h2 class="text-4xl font-bold mb-12 text-center text-dark font-heading">DESSERTLAR</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+              <!-- Item 1 -->
+              <div class="bg-secondary rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition duration-300">
+                <img src="http://static.photos/food/640x360/20" alt="Mango Sticky Rice" class="w-full h-48 object-cover">
+                <div class="p-6">
+                  <div class="flex justify-between items-start mb-2">
+                    <h3 class="text-2xl font-bold text-dark">Mango Sticky Rice</h3>
+                    <span class="text-xl font-bold text-primary">$7.99</span>
+                  </div>
+                  <p class="text-gray-700 mb-4">Sweet sticky rice with fresh mango slices and coconut milk sauce.</p>
+                  <div class="flex justify-between items-center">
+                    <span class="text-sm font-semibold text-primary">SPICE LEVEL: NONE</span>
+                    <button class="bg-primary hover:bg-red-700 text-white font-bold py-2 px-4 rounded-full transition duration-300">Add to Order</button>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Item 2 -->
+              <div class="bg-secondary rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition duration-300">
+                <img src="http://static.photos/food/640x360/21" alt="Thai Donuts" class="w-full h-48 object-cover">
+                <div class="p-6">
+                  <div class="flex justify-between items-start mb-2">
+                    <h3 class="text-2xl font-bold text-dark">Thai Donuts</h3>
+                    <span class="text-xl font-bold text-primary">$5.99</span>
+                  </div>
+                  <p class="text-gray-700 mb-4">Light and fluffy donuts served with pandan custard dipping sauce.</p>
+                  <div class="flex justify-between items-center">
+                    <span class="text-sm font-semibold text-primary">SPICE LEVEL: NONE</span>
+                    <button class="bg-primary hover:bg-red-700 text-white font-bold py-2 px-4 rounded-full transition duration-300">Add to Order</button>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Item 3 -->
+              <div class="bg-secondary rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition duration-300">
+                <img src="http://static.photos/food/640x360/22" alt="Coconut Ice Cream" class="w-full h-48 object-cover">
+                <div class="p-6">
+                  <div class="flex justify-between items-start mb-2">
+                    <h3 class="text-2xl font-bold text-dark">Coconut Ice Cream</h3>
+                    <span class="text-xl font-bold text-primary">$6.99</span>
+                  </div>
+                  <p class="text-gray-700 mb-4">Homemade coconut ice cream with sticky rice and toasted peanuts.</p>
+                  <div class="flex justify-between items-center">
+                    <span class="text-sm font-semibold text-primary">SPICE LEVEL: NONE</span>
+                    <button class="bg-primary hover:bg-red-700 text-white font-bold py-2 px-4 rounded-full transition duration-300">Add to Order</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Call to Action -->
+      <section class="py-16 px-4 bg-primary text-white text-center">
+        <div class="max-w-4xl mx-auto">
+          <h2 class="text-3xl font-bold mb-6 font-heading">USTO BOBO CAFEDA KUTIB QOLAMIZ?</h2>
+          <p class="text-xl mb-8">Bugun uchun qaynoq kayfiyat istasangiz tashrif buyuring!</p>
+          <a href="#location" class="bg-white hover:bg-gray-100 text-primary font-bold py-3 px-8 rounded-full text-lg transition duration-300 inline-block">Get Directions</a>
+        </div>
+      </section>
+    </main>
+
+    <custom-footer></custom-footer>
+
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>
+      feather.replace();
+    </script>
+</body>
+</html>
